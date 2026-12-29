@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/auth_lib",
-  "version": "0.0.135",
+  "version": "0.0.136",
   "description": "Firebase authentication utilities with token refresh handling",
   "type": "module",
   "main": "./dist/index.js",
@@ -36,6 +36,11 @@
       "types": "./dist/auth/index.d.ts",
       "import": "./dist/auth/index.js",
       "default": "./dist/auth/index.js"
+    },
+    "./auth-context": {
+      "types": "./dist/auth/context-index.d.ts",
+      "import": "./dist/auth/context-index.js",
+      "default": "./dist/auth/context-index.js"
     },
     "./auth-native": {
       "types": "./dist/auth/index.rn.d.ts",

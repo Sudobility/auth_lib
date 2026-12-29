@@ -130,6 +130,7 @@ Beyond the root entry, the package exposes focused subpaths (see `exports` in
 | `@sudobility/auth_lib/account` | `deleteAccount` only — safe to import from an app that does not ship `@react-native-firebase` (the root RN entry statically requires it) |
 | `@sudobility/auth_lib/auth-js` | JS-SDK auth hook/context (`useFirebaseAuthJs`, `loadFirebaseJsAuth`, `useIsLoggedIn`, `useAuthUser`) for web + desktop |
 | `@sudobility/auth_lib/auth-native` | `@react-native-firebase` variant of the same auth hook |
+| `@sudobility/auth_lib/auth-context` | The auth context only (`createFirebaseAuthContext`, `useIsLoggedIn`, `useAuthUser`), no Firebase SDK: for libraries that read auth state on every platform |
 
 ## Dual Entry Points
 

@@ -57,7 +57,7 @@ the public export surface.
 ## Subpath exports (package.json `exports`)
 
 `.` (root, has `react-native` condition), `./oauth`, `./signin`, `./account`,
-`./auth-js` (JS-SDK auth, no RN condition → web/desktop), `./auth-native` (RN auth).
+`./auth-js` (JS-SDK auth, no RN condition → web/desktop), `./auth-native` (RN auth), `./auth-context` (context + `useAuthUser`/`useIsLoggedIn` only, no Firebase SDK: what libraries import).
 
 ## Architecture & non-obvious rules
 
